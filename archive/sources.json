@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://data.unodc.org/api/dataset/v1/reports/hom-victim/data?indicator=Victims%20of%20intentional%20homicide&dimension=Total&category=Total&age=Total&limit=10000",
+    "file": "unodc-hom-victim.json",
+    "retrieved": "2026-12-04",
+    "bytes": 5494912,
+    "sha256": "86884dee9a01208c82c1a15e5d17411a1ba1f2d1ced3fc39a7252fbf18319179",
+    "note": "15345 rows, paged"
+  },
+  {
+    "url": "https://data.unodc.org/datareport/hom-victim",
+    "file": "unodc-portal-page.html",
+    "retrieved": "2026-12-04",
+    "bytes": 94449,
+    "sha256": "caabdafecb9128aedb845cee2f6b9f9511d98f9373d11766b30504af33f813bb",
+    "note": "script blocks emptied"
+  },
+  {
+    "url": "https://data.unodc.org/api/dataset/reports/hom-victim",
+    "file": "unodc-api-page.html",
+    "retrieved": "2026-12-04",
+    "bytes": 40167,
+    "sha256": "3c1c9fb875f32f300a1704a1e9fde0ab296ccd1c0e6722de165595962448b96c",
+    "note": "script blocks emptied"
+  },
+  {
+    "url": "https://www.unodc.org/unodc/legal.html",
+    "file": "unodc-terms-of-use.html",
+    "retrieved": "2026-12-04",
+    "bytes": 27532,
+    "sha256": "2d4f336ca3f47b9e90a4fde0a2f08067673058f5a31526b68ddba83afe48e4c8",
+    "note": "script blocks emptied"
+  }
+]
