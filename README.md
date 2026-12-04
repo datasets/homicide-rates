@@ -1,12 +1,12 @@
-El Salvador's homicide rate fell from 108 victims per 100,000 people in 2015, the highest of any country reporting that year, to 3.3 in 2024, lower than the US. This dataset holds the United Nations Office on Drugs and Crime (UNODC) figures for intentional homicide victims by country and year: counts, rates per 100,000 people, and the split by sex, for about 200 countries and territories from 2003 to 2024.
+El Salvador's homicide rate fell from 108 victims per 100,000 people in 2015, the highest of any country reporting that year, to 3.3 in 2024, below the US's 2023 rate of 5.8. This dataset holds the United Nations Office on Drugs and Crime (UNODC) figures for intentional homicide victims by country and year: counts, rates per 100,000 people, and the split by sex, for about 200 countries and territories from 2003 to 2024.
 
 ## What stands out
 
 - **A typical country has about 2.4 victims per 100,000 people a year.** That is the median of the 146 countries whose latest figure is from 2020 or later. In 32 of them the rate is 10 or more; in 45 it is below 1.
-- **Latin America and the Caribbean carry the top rates.** In 2024 the highest were Turks and Caicos (103), Haiti (64), Saint Kitts and Nevis (60) and Saint Vincent and the Grenadines (51). Among larger countries, South Africa (40), Ecuador (39), Mexico (26) and Colombia (24) are highest.
-- **Some rates have moved enormously.** El Salvador fell 33-fold, from 6,656 victims in 2015 to 209 in 2024. Honduras fell from 83 in 2011 to 24 in 2024. Ecuador went the other way: from 5.8 in 2018 to 46 in 2023, eight times higher.
+- **Latin America and the Caribbean carry the top rates.** In 2024 the highest were Turks and Caicos (103), Haiti (64), Saint Kitts and Nevis (60) and Saint Vincent and the Grenadines (51). Among bigger countries, examples are South Africa (40), Ecuador (39), Mexico (26) and Colombia (24).
+- **Some rates have moved enormously.** El Salvador fell 33-fold, from 6,656 victims in 2015 to 209 in 2024. Honduras fell from 83 in 2011 to 24 in 2024. Ecuador went the other way: from 5.8 in 2018 to 46 in 2023, about eight times its 2018 level.
 - **The US rate is nearly three times Canada's and six times Germany's.** The US rate was 4.4 in 2014, 6.8 in 2021 (23,062 victims) and 5.8 in 2023. In 2023 Canada had 2.0, France 1.3, Germany 0.9, England and Wales 0.9 and Japan 0.2 (the US is 25 times Japan).
-- **About four in five victims are men.** In the latest year of each of 137 countries with a sex split, 81% of victims were men. The male rate is a median 3.3 times the female rate.
+- **About four in five victims are men.** Taking each country's latest year with a split by sex (155 countries with at least one victim), 82% of victims were men. The male rate is a median 3.4 times the female rate (among countries with a nonzero female rate).
 - **Coverage thins at the end.** UNODC has 2024 figures for 95 countries, against 165 for 2008, so the newest year is incomplete and the countries in it are not a random sample.
 
 ## Data

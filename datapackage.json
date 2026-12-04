@@ -1,7 +1,7 @@
 {
   "name": "homicide-rates",
   "title": "Homicide Rates by Country",
-  "description": "Intentional homicide victims per 100,000 people by country and year, with counts and the male-female split. El Salvador's rate fell from 108 in 2015 to 3.3 in 2024, below the US's.",
+  "description": "Intentional homicide victims per 100,000 people by country and year, with counts and the male-female split. El Salvador's rate fell from 108 in 2015 to 3.3 in 2024, below the US's 5.8 in 2023.",
   "status": "monitored",
   "keywords": [
     "homicide rate",
@@ -158,7 +158,7 @@
     {
       "name": "latin-america",
       "title": "Homicide rate in five Latin American countries",
-      "description": "Victims per 100,000 people. El Salvador went from the world's highest rate among reporting countries, 108 in 2015, to 3.3 in 2024, below the US. Honduras fell from 83 to 24 since 2011; Ecuador's rose eightfold in five years, to 46 in 2023.",
+      "description": "Victims per 100,000 people. El Salvador went from the world's highest rate among reporting countries, 108 in 2015, to 3.3 in 2024, below the US's 2023 rate of 5.8. Honduras fell from 83 to 24 since 2011; Ecuador's rose eightfold in five years, to 46 in 2023.",
       "resourceName": "victims-by-country-year",
       "specType": "plot",
       "spec": {

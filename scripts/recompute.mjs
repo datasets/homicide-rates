@@ -22,7 +22,8 @@ console.log("median latest rate", med(L.map((r) => r.rate_total)).toFixed(2), "n
 for (const [iso, ys] of [["SLV", [2015, 2016, 2019, 2022, 2023, 2024]], ["USA", [2003, 2010, 2014, 2019, 2020, 2021, 2022, 2023, 2024]], ["JPN", [2003, 2023]], ["NZL", [2018, 2022, 2023, 2024]], ["ZAF", [2003, 2010, 2015, 2019, 2020, 2021, 2022, 2023]], ["JAM", [2003, 2005, 2007, 2018, 2022, 2023]], ["HND", [2011, 2012, 2019, 2022, 2023, 2024]], ["GBR_E_W", [2003, 2023, 2024]], ["COL", [2003, 2010, 2015, 2022, 2023, 2024]], ["MEX", [2003, 2011, 2018, 2023, 2024]], ["ECU", [2015, 2022, 2023, 2024]], ["VEN", [2012, 2016, 2019, 2021]], ["BRA", [2003, 2017, 2022, 2023, 2024]], ["CAN", [2003, 2023]], ["DEU", [2003, 2023]], ["FRA", [2003, 2023]]])
   console.log(iso, ys.map((y) => { const r = by(iso, y); return `${y}:${r && r.rate_total != null ? r.rate_total.toFixed(2) + "/" + r.victims_total : "-"}`; }).join("  "));
 // sex: share of victims male, latest year per country with both
-const both = L.filter((r) => r.victims_male != null && r.victims_female != null && r.victims_total > 0);
+const latestSex = (iso) => R.filter((r) => r.iso3 === iso && r.victims_male != null && r.victims_female != null ).sort((x, y) => y.year - x.year)[0];
+const both = [...new Set(R.map((r) => r.iso3))].map(latestSex).filter((r) => r && r.victims_male + r.victims_female > 0); // each country's latest year with a sex split
 const M = both.reduce((a, r) => a + r.victims_male, 0), F = both.reduce((a, r) => a + r.victims_female, 0);
 console.log("male share of victims (latest per country, both sexes present):", (100 * M / (M + F)).toFixed(1), "n", both.length, "male victims", M, "female", F);
 const ratio = both.filter((r) => r.rate_female > 0).map((r) => r.rate_male / r.rate_female);
