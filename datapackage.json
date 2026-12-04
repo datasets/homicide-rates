@@ -309,8 +309,8 @@
             "x": "year",
             "y": "value",
             "text": "label",
-            "dy": -12,
-            "dx": 0,
+            "dy": -28,
+            "dx": -4,
             "textAnchor": "end"
           },
           {
