@@ -26,7 +26,7 @@ const latestSex = (iso) => R.filter((r) => r.iso3 === iso && r.victims_male != n
 const both = [...new Set(R.map((r) => r.iso3))].map(latestSex).filter((r) => r && r.victims_male + r.victims_female > 0); // each country's latest year with a sex split
 const M = both.reduce((a, r) => a + r.victims_male, 0), F = both.reduce((a, r) => a + r.victims_female, 0);
 console.log("male share of victims (latest per country, both sexes present):", (100 * M / (M + F)).toFixed(1), "n", both.length, "male victims", M, "female", F);
-const ratio = both.filter((r) => r.rate_female > 0).map((r) => r.rate_male / r.rate_female);
+const ratio = both.filter((r) => r.rate_female > 0 && r.rate_male != null).map((r) => r.rate_male / r.rate_female);
 console.log("median male/female rate ratio", med(ratio).toFixed(2));
 console.log("countries where male share >= 80%:", both.filter((r) => r.victims_male / (r.victims_male + r.victims_female) >= 0.8).length, "of", both.length);
 console.log("sum of victims in latest-year rows", L.reduce((a, r) => a + (r.victims_total ?? 0), 0));
