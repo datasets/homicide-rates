@@ -6,7 +6,7 @@ El Salvador's homicide rate fell from 108 victims per 100,000 people in 2015, th
 - **Latin America and the Caribbean carry the top rates.** In 2024 the highest were Turks and Caicos (103), Haiti (64), Saint Kitts and Nevis (60) and Saint Vincent and the Grenadines (51). Among bigger countries, examples are South Africa (40), Ecuador (39), Mexico (26) and Colombia (24).
 - **Some rates have moved enormously.** El Salvador fell 33-fold, from 6,656 victims in 2015 to 209 in 2024. Honduras fell from 83 in 2011 to 24 in 2024. Ecuador went the other way: from 5.8 in 2018 to 46 in 2023, about eight times its 2018 level.
 - **The US rate is nearly three times Canada's and six times Germany's.** The US rate was 4.4 in 2014, 6.8 in 2021 (23,062 victims) and 5.8 in 2023. In 2023 Canada had 2.0, France 1.3, Germany 0.9, England and Wales 0.9 and Japan 0.2 (the US is 25 times Japan).
-- **About four in five victims are men.** Taking each country's latest year with a split by sex (155 countries with at least one victim), 82% of victims were men. The male rate is a median 3.5 times the female rate (among countries with a nonzero female rate).
+- **About four in five victims are men.** Taking each country's latest year with counts and nonzero rates for both sexes (153 countries), 82% of victims were men, and the male rate is a median 3.6 times the female rate.
 - **Coverage thins at the end.** UNODC has 2024 figures for 95 countries, against 165 for 2008, so the newest year is incomplete and the countries in it are not a random sample.
 
 ## Data
