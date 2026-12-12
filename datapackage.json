@@ -1,7 +1,7 @@
 {
   "name": "homicide-rates",
   "title": "Homicide Rates by Country",
-  "description": "Intentional homicide victims per 100,000 people by country and year, with counts and the male-female split. El Salvador's rate fell from 108 in 2015 to 3.3 in 2024, below the US's 5.8 in 2023.",
+  "description": "El Salvador's homicide rate fell from 108 per 100,000 people in 2015, the highest of any reporting country, to about 3 in 2024, below the US rate of about 6. UN figures on homicide victims, with counts, rates and the split by sex, for about 200 countries and territories since 2003.",
   "status": "monitored",
   "keywords": [
     "homicide rate",
@@ -157,8 +157,8 @@
   "views": [
     {
       "name": "latin-america",
-      "title": "Homicide rate in five Latin American countries",
-      "description": "Victims per 100,000 people. El Salvador went from the world's highest rate among reporting countries, 108 in 2015, to 3.3 in 2024, below the US's 2023 rate of 5.8. Honduras fell from 83 to 24 since 2011; Ecuador's rose eightfold in five years, to 46 in 2023.",
+      "title": "El Salvador's homicide rate fell from 108 to 3 per 100,000 in nine years",
+      "description": "Homicide victims per 100,000 people in El Salvador (black) and four other Latin American countries (grey). Ecuador's rate rose eightfold in five years; Honduras, Colombia and Mexico are around 25.",
       "resourceName": "victims-by-country-year",
       "specType": "plot",
       "spec": {
@@ -166,7 +166,7 @@
         "marginLeft": 56,
         "x": {
           "tickFormat": "d",
-          "label": "Year"
+          "label": null
         },
         "y": {
           "tickFormat": ",d",
@@ -303,7 +303,7 @@
               {
                 "year": 2024,
                 "value": 3.3,
-                "label": "El Salvador 2024: 3.3"
+                "label": "El Salvador 2024: 3"
               }
             ],
             "x": "year",
@@ -328,13 +328,29 @@
             "dy": -10,
             "dx": 0,
             "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "value": 24.6,
+                "label": "Honduras, Colombia, Mexico: about 25"
+              }
+            ],
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "dy": -26,
+            "dx": -4,
+            "textAnchor": "end"
           }
         ]
       }
     },
     {
       "name": "us-and-peers",
-      "title": "US homicide rate against five rich countries",
+      "title": "The US homicide rate is three times Canada's and six times Germany's",
       "description": "Victims per 100,000 people. The US fell from 5.8 in 2006 to 4.4 in 2014, jumped to 6.8 in 2021 and was back to 5.8 in 2023: nearly three times Canada's 2.0 and about six times Germany's or England and Wales's 0.9. Japan's is 0.2.",
       "resourceName": "victims-by-country-year",
       "specType": "plot",
@@ -343,7 +359,7 @@
         "marginLeft": 56,
         "x": {
           "tickFormat": "d",
-          "label": "Year",
+          "label": null,
           "domain": [
             2003,
             2024

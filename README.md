@@ -1,4 +1,4 @@
-El Salvador's homicide rate fell from 108 victims per 100,000 people in 2015, the highest of any country reporting that year, to 3.3 in 2024, below the US's 2023 rate of 5.8. This dataset holds the United Nations Office on Drugs and Crime (UNODC) figures for intentional homicide victims by country and year: counts, rates per 100,000 people, and the split by sex, for about 200 countries and territories from 2003 to 2024.
+El Salvador's homicide rate fell from 108 per 100,000 people in 2015, the highest of any reporting country, to about 3 in 2024, below the US rate of about 6. This dataset holds the United Nations Office on Drugs and Crime (UNODC) figures for intentional homicide victims by country and year: counts, rates per 100,000 people, and the split by sex, for about 200 countries and territories from 2003 to 2024.
 
 ## What stands out
 
