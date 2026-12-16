@@ -293,9 +293,9 @@
             "x": "year",
             "y": "value",
             "text": "label",
-            "dy": -10,
-            "dx": -6,
-            "textAnchor": "end"
+            "dy": 4,
+            "dx": 8,
+            "textAnchor": "start"
           },
           {
             "type": "text",
