@@ -9,6 +9,10 @@ El Salvador's homicide rate fell from 108 per 100,000 people in 2015, the highes
 - **About four in five victims are men.** Taking each country's latest year with counts and nonzero rates for both sexes (153 countries), 82% of victims were men, and the male rate is a median 3.6 times the female rate.
 - **Coverage thins at the end.** UNODC has 2024 figures for 95 countries, against 165 for 2008, so the newest year is incomplete and the countries in it are not a random sample.
 
+## Stories from this data
+
+- [Is America safer than it used to be?](https://datahub.io/blog/america-safer): In 29 of the 33 years Gallup has asked, most Americans said crime was rising. Police records, the murder count and the government's survey of victims tell a different story.
+
 ## Data
 
 One row per country and year, from UNODC's Data Portal report "Victims of intentional homicide" (the totals rows: all ages, all situations), retrieved 2026-12-04 through UNODC's open API. Two tables in `data/`:
